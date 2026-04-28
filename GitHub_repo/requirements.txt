@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+torch
+tensorboard
+jupyter
+ipykernel
+
+# UnitMatchPy and DeepUnitMatch must be installed separately. See:
+# https://github.com/EnnyvanBeest/UnitMatch
